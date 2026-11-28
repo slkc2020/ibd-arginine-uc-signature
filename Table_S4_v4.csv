@@ -1,0 +1,24 @@
+Section,Cohort,Group,n,Statistic,Value,P_value
+Baseline prediction,GSE16879 (infliximab),Responders / non-responders,24 (8R/16NR),Fixed-signature AUC (NR direction),0.62,CI 0.33-0.91 (opposite-to-expected)
+Baseline prediction,GSE73661 (vedolizumab),Healed / not healed,41 (16H/25NH),Fixed-signature AUC,0.53,uninformative
+Longitudinal paired,GSE92415 golimumab arm (primary),Week-6 responders,24,Median delta,-0.94,0.0022
+Longitudinal paired,GSE92415 golimumab arm (primary),Week-6 non-responders,18,Median delta,-0.12,0.26
+Longitudinal paired,GSE92415 golimumab arm,between-group delta,42,Rank-sum,NA,0.058
+Longitudinal paired,GSE92415 all 65 pairs (sensitivity),Week-6 responders (both arms),32,Median delta,-0.94,4.0e-04
+Longitudinal paired,GSE92415 all 65 pairs (sensitivity),Week-6 non-responders,33,Median delta,-0.17,0.20
+Longitudinal paired,GSE92415 all 65 pairs (sensitivity),between-group delta,65,Rank-sum,NA,0.025
+Longitudinal paired,GSE92415 placebo arm,All placebo pairs,23,Median delta,-0.31,0.11
+Longitudinal paired,GSE92415 placebo arm,Placebo responders,8,Median delta,-0.96,0.15 (descriptive)
+Longitudinal paired,GSE92415 placebo arm,Placebo non-responders,15,Median delta,-0.24,0.49 (descriptive)
+Longitudinal paired,GSE16879 (infliximab before-after),Responders,8,Median delta,-2.00,0.0078
+Longitudinal paired,GSE16879 (infliximab before-after),Non-responders,16,Median delta,-0.43,0.018
+Longitudinal paired,GSE16879 responder vs non-responder delta,Between-group,24,Rank-sum,NA,0.0013
+Longitudinal trajectory,GSE23597 infliximab-treated (primary),W30 responders,11,Mean W0/W8/W30,+0.92/-0.88/-1.46,0.00098 (W0 vs W30)
+Longitudinal trajectory,GSE23597 infliximab-treated (primary),W30 non-responders,5,Mean W0/W8/W30,+0.76/+0.86/+0.59,1.0
+Longitudinal trajectory,GSE23597,Placebo,6,Mean W0/W8/W30,+0.10/+0.33/-0.09,0.69 (descriptive)
+Longitudinal trajectory,GSE23597 Friedman across time,All complete trios,22,Chi-square,10.09,0.0064
+Single-gene decomposition,GSE92415 golimumab responders (z-scale),ASS1,24,Median delta,-0.57,0.021
+Single-gene decomposition,GSE92415 golimumab responders (z-scale),NOS2,24,Median delta,-0.96,0.0010
+Single-gene decomposition,GSE92415 golimumab responders (z-scale),SMOX,24,Median delta,-0.25,0.16
+Single-gene decomposition,GSE92415 golimumab responders (z-scale),OTC,24,Median delta,+0.25,0.25
+Single-gene decomposition,GSE92415 golimumab responders (z-scale),PADI2,24,Median delta,+0.63,4.0e-04
